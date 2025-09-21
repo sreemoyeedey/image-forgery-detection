@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/SREEMOYEE/Downloads/image-forgery-detection/scripts/mlruns/813150322417814551/models/m-9a662e9c7dc44898846b3b6687f4ba23/artifacts
+creation_timestamp: 1758221225524
+experiment_id: '813150322417814551'
+last_updated_timestamp: 1758221253880
+model_id: m-9a662e9c7dc44898846b3b6687f4ba23
+model_type: null
+name: model
+source_run_id: a989d400d34e44e584ffbff0fd9f938c
+status: 2
+status_message: null

@@ -1,0 +1,15 @@
+tensorflow>=2.10
+opencv-python-headless
+albumentations
+numpy
+pandas
+scikit-learn
+matplotlib
+jupyter
+tqdm
+kaggle      
+flask
+requests
+mlflow
+flask-sqlalchemy
+pillow

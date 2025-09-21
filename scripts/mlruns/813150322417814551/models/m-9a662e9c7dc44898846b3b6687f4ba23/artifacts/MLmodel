@@ -1,0 +1,20 @@
+artifact_path: file:///C:/Users/SREEMOYEE/Downloads/image-forgery-detection/scripts/mlruns/813150322417814551/models/m-9a662e9c7dc44898846b3b6687f4ba23/artifacts
+flavors:
+  keras:
+    data: data
+    keras_backend: tensorflow
+    keras_version: 3.11.3
+    save_exported_model: false
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.keras
+    python_version: 3.13.6
+mlflow_version: 3.4.0
+model_id: m-9a662e9c7dc44898846b3b6687f4ba23
+model_size_bytes: 39704237
+model_uuid: m-9a662e9c7dc44898846b3b6687f4ba23
+prompts: null
+run_id: a989d400d34e44e584ffbff0fd9f938c
+utc_time_created: '2025-09-18 18:47:05.652081'
